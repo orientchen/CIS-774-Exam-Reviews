@@ -179,4 +179,4 @@ Review material for Questions 7 and 8: [BNF Examples](https://github.com/orientc
 
 ## Preparation
 
-Students should review the three quizzes listed in Part I, the relevant lecture materials, programming examples, exercises, and assignments. Students should be able to solve problems independently rather than simply memorize answers.
+Review the three quizzes listed in Part I, the relevant lecture materials, programming examples, exercises, and assignments. The questions in this review are examples, so study the related topics as well. The actual exam questions may differ from the examples. Practice solving problems independently and explaining your reasoning.
