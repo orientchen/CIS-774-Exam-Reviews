@@ -62,7 +62,13 @@ Given the query:
 - Determine all possible values of `X`.
 - Explain how recursion and backtracking produce the results.
 
-Review material: [ancestor.pl](https://github.com/orientchen/CIS-774-Prolog-Logic-Programming/blob/main/ancestor.pl).
+**Review materials**
+
+- [Recursive append and backward queries](https://github.com/orientchen/CIS-774-Prolog-Logic-Programming/blob/main/CIS774_Prolog_Part2_Examples/append-lists.md) traces recursive calls to a base case and shows how bindings propagate back through successful calls.
+- [Depth-first search, backtracking, and clause order](https://github.com/orientchen/CIS-774-Prolog-Logic-Programming/blob/main/CIS774_Prolog_Part2_Examples/search-backtracking.md) traces how Prolog revisits a choice point when a goal fails or when you type `;` to request another answer.
+- [ancestor.pl](https://github.com/orientchen/CIS-774-Prolog-Logic-Programming/blob/main/ancestor.pl) provides a runnable ancestor example.
+
+Recursion occurs when a rule calls the same predicate on a new goal. Backtracking occurs when Prolog returns to an earlier choice point, undoes bindings made after that point, and tries another alternative.
 
 ### 3. Common Lisp — Evaluate Expressions
 
@@ -80,6 +86,11 @@ Determine the result of each expression:
 (mapcar #'1+ '(1 2 3))
 ```
 
+**Review materials**
+
+- [List operations examples](https://github.com/orientchen/CIS-774-Common-Lisp-Codespaces/blob/main/examples/list-operations.lisp) shows how to use `car`, `cdr`, and `cons`.
+- [Graph representation example](https://github.com/orientchen/CIS-774-Common-Lisp-Codespaces/blob/main/ai-examples/graph-representation.lisp) uses `mapcar` with `#'cadr`. In the review expression, `#'1+` supplies the increment function. `mapcar` applies that function to each element and returns the results in a new list.
+
 ### 4. Common Lisp — Recursive Functions
 
 Consider the following function:
@@ -95,6 +106,10 @@ Consider the following function:
 - Identify the base case and recursive case.
 - Trace the execution of `(my-sum '(3 5 7))`.
 - Determine the final result.
+
+**Review material**
+
+- [Recursive list membership example](https://github.com/orientchen/CIS-774-Common-Lisp-Codespaces/blob/main/examples/my-member.lisp) checks for an empty list and uses `cdr` to make the list smaller on each recursive call. When tracing `my-sum`, write down the list passed to each call. Once the base case returns, work back through the calls and evaluate each pending addition.
 
 ### 5. COBOL — Trace Program Execution
 
